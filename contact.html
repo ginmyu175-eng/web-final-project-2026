@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="오렌지스톤 스튜디오의 게임과 굿즈에 관해 문의하는 페이지입니다.">
+  <title>문의하기 | 오렌지스톤 스튜디오</title>
+</head>
+<body>
+  <header>
+    <a href="index.html">오렌지스톤 스튜디오</a>
+    <nav aria-label="주 메뉴">
+      <a href="index.html#games">게임</a>
+      <a href="index.html#merch">굿즈</a>
+      <a href="index.html#studio">스튜디오</a>
+      <a href="contact.html" aria-current="page">문의하기</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>문의하기</h1>
+    <p>게임, 굿즈, 스튜디오 협업에 관한 문의를 작성할 수 있습니다.</p>
+    <p id="form-note">수업용 화면입니다. 입력한 내용은 전송되지 않습니다.</p>
+
+    <form id="contact-form" aria-describedby="form-note">
+      <p>
+        <label for="name">이름</label>
+        <input id="name" name="name" type="text" autocomplete="name" required>
+      </p>
+      <p>
+        <label for="email">이메일</label>
+        <input id="email" name="email" type="email" autocomplete="email" required>
+      </p>
+      <p>
+        <label for="topic">문의 분야</label>
+        <select id="topic" name="topic" required>
+          <option value="">분야를 선택해 주세요</option>
+          <option value="game">게임</option>
+          <option value="goods">굿즈</option>
+          <option value="studio">스튜디오·협업</option>
+        </select>
+      </p>
+      <p>
+        <label for="message">문의 내용</label>
+        <textarea id="message" name="message" rows="6" required></textarea>
+      </p>
+      <button type="submit" disabled>작성 완료</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>오렌지스톤 스튜디오 · 대표 김민규</p>
+    <p>기초웹개발론 기말 프로젝트를 위한 가상 상점입니다.</p>
+  </footer>
+</body>
+</html>
