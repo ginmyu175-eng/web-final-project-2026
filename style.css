@@ -1,0 +1,99 @@
+:root {
+  --paper: #f8f7f2;
+  --ink: #1d201c;
+  --accent: #ff773e;
+  --muted: #555b51;
+  --line: #929689;
+}
+
+* { box-sizing: border-box; }
+body, h1, h2, h3, p { margin: 0; }
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font: 1rem/1.65 system-ui, sans-serif;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+header, main, footer {
+  width: min(70rem, calc(100% - 3rem));
+  margin-inline: auto;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding-block: 1.25rem;
+  border-bottom: 1px solid var(--line);
+}
+
+header > a { font-weight: 800; }
+nav { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; }
+a { color: inherit; text-underline-offset: .25em; }
+:focus-visible { outline: 3px solid #a63b0b; outline-offset: 4px; }
+main { padding-block: 2.5rem; }
+section { padding-block: 2rem; }
+section + section { border-top: 1px solid var(--line); }
+main h1 { font-size: clamp(2.25rem, 6vw, 4.75rem); line-height: 1.15; }
+h2 { margin-bottom: 1rem; }
+h3 { margin-bottom: .35rem; }
+main p { max-width: 65ch; }
+.hero { padding: clamp(1.5rem, 6vw, 4rem); background: var(--accent); }
+.hero p, .hero a, main > p { margin-top: .8rem; }
+.hero a { display: inline-block; font-weight: 700; }
+
+.game-grid, #merch ul {
+  display: grid;
+  gap: 1rem;
+}
+.game-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+#merch ul {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  padding: 0;
+  list-style: none;
+}
+.game-grid article, #merch li {
+  padding: 1rem;
+  background: #fffefa;
+  border-top: 2px solid var(--accent);
+}
+
+form { max-width: 38rem; margin-top: 1.5rem; }
+form p + p { margin-top: 1rem; }
+label { display: block; margin-bottom: .35rem; font-weight: 700; }
+input, select, textarea, button { font: inherit; color: inherit; }
+input, select, textarea {
+  width: 100%;
+  padding: .6rem .75rem;
+  background: #fffefa;
+  border: 1px solid var(--line);
+  border-radius: .25rem;
+}
+textarea { resize: vertical; }
+button {
+  margin-top: 1rem;
+  padding: .6rem 1rem;
+  border: 1px solid var(--ink);
+  border-radius: .25rem;
+  background: var(--accent);
+  font-weight: 700;
+}
+button:disabled { background: #e6e4dc; color: var(--muted); }
+footer {
+  padding-block: 1.25rem;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+}
+
+@media (max-width: 900px) {
+  #merch ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 600px) {
+  header, main, footer { width: calc(100% - 2rem); }
+  header { flex-direction: column; align-items: flex-start; }
+  .game-grid, #merch ul { grid-template-columns: 1fr; }
+}
