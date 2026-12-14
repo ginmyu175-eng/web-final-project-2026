@@ -7,6 +7,7 @@
   <title>문의하기 | 오렌지스톤 스튜디오</title>
   <link rel="stylesheet" href="style.css">
   <script src="theme.js" defer></script>
+  <script src="contact.js" defer></script>
 </head>
 <body>
   <header>
@@ -25,30 +26,39 @@
     <p>게임, 굿즈, 스튜디오 협업에 관한 문의를 작성할 수 있습니다.</p>
     <p id="form-note">수업용 화면입니다. 입력한 내용은 전송되지 않습니다.</p>
 
-    <form id="contact-form" aria-describedby="form-note">
+    <form id="contact-form" aria-describedby="form-note" novalidate>
       <p>
         <label for="name">이름</label>
-        <input id="name" name="name" type="text" autocomplete="name" required>
+        <input id="name" name="name" type="text" autocomplete="name" aria-describedby="name-error" required>
+        <span class="field-error" id="name-error"></span>
       </p>
       <p>
         <label for="email">이메일</label>
-        <input id="email" name="email" type="email" autocomplete="email" required>
+        <input id="email" name="email" type="email" autocomplete="email" aria-describedby="email-error" required>
+        <span class="field-error" id="email-error"></span>
       </p>
       <p>
         <label for="topic">문의 분야</label>
-        <select id="topic" name="topic" required>
+        <select id="topic" name="topic" aria-describedby="topic-error" required>
           <option value="">분야를 선택해 주세요</option>
           <option value="game">게임</option>
           <option value="goods">굿즈</option>
           <option value="studio">스튜디오·협업</option>
         </select>
+        <span class="field-error" id="topic-error"></span>
       </p>
       <p>
         <label for="message">문의 내용</label>
-        <textarea id="message" name="message" rows="6" required></textarea>
+        <textarea id="message" name="message" rows="6" aria-describedby="message-error" required></textarea>
+        <span class="field-error" id="message-error"></span>
       </p>
       <button type="submit" disabled>작성 완료</button>
     </form>
+    <dialog id="contact-success" aria-labelledby="success-title" aria-describedby="success-note">
+      <h2 id="success-title">문의 작성 완료</h2>
+      <p id="success-note">입력한 내용을 확인했습니다. 수업용 폼이므로 문의는 전송되지 않습니다.</p>
+      <button type="button" id="close-success">확인</button>
+    </dialog>
   </main>
 
   <footer>

@@ -9,6 +9,7 @@
   --disabled: #e6e4dc;
   --focus: #a63b0b;
   --accent-ink: #1d201c;
+  --error: #a32d25;
 }
 
 :root.dark-mode {
@@ -20,6 +21,7 @@
   --surface: #242822;
   --disabled: #343a31;
   --focus: #ff9163;
+  --error: #ff9b88;
 }
 
 * { box-sizing: border-box; }
@@ -90,6 +92,18 @@ input, select, textarea {
   border-radius: .25rem;
 }
 textarea { resize: vertical; }
+.field-error { display: block; color: var(--error); font-size: .9rem; }
+.field-error:not(:empty) { margin-top: .25rem; }
+[aria-invalid="true"] { border-color: var(--error); }
+dialog {
+  width: min(28rem, calc(100% - 2rem));
+  padding: 1.5rem;
+  color: var(--ink);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: .5rem;
+}
+dialog::backdrop { background: rgb(0 0 0 / 60%); }
 button {
   margin-top: 1rem;
   padding: .6rem 1rem;
