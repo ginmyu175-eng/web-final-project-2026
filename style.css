@@ -122,6 +122,30 @@ footer {
   color: var(--muted);
 }
 
+.game-grid img, #merch img {
+  display: block;
+  width: 100%;
+  margin-bottom: .75rem;
+  object-fit: cover;
+}
+.game-grid img { aspect-ratio: 2; }
+#merch img { aspect-ratio: 4 / 3; }
+
+#gallery { visibility: visible; }
+.gallery-heading { display: flex; flex-wrap: wrap; gap: .5rem 1rem; align-items: center; justify-content: space-between; margin-bottom: 1rem; }
+.gallery-heading h2 { margin: 0; }
+.gallery-heading button { margin-top: 0; }
+#gallery:not(.is-initialized) .splide__arrows { display: none; }
+#gallery:not(.is-initialized) .splide__list { display: block; }
+#gallery .splide__slide img {
+  display: block;
+  width: 100%;
+  height: clamp(12rem, 40vw, 24rem);
+  object-fit: contain;
+  background: #191c19;
+}
+#gallery .splide__slide p { padding: .75rem 0; }
+
 @media (max-width: 900px) {
   #merch ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }

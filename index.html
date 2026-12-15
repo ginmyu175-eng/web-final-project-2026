@@ -5,8 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="사신수와 랜덤게임70을 만든 오렌지스톤 스튜디오의 게임과 굿즈를 소개합니다.">
   <title>오렌지스톤 스튜디오</title>
+  <link rel="stylesheet" href="vendor/splide/splide-core.min.css">
   <link rel="stylesheet" href="style.css">
   <script src="theme.js" defer></script>
+  <script src="vendor/splide/splide.min.js" defer></script>
+  <script src="gallery.js" defer></script>
 </head>
 <body>
   <header>
@@ -30,25 +33,57 @@
     <section id="games">
       <h2>디지털 게임</h2>
       <div class="game-grid">
-      <article>
-        <h3>사신수</h3>
-        <p>낯선 학교를 탐색하고 부적 카드로 실시간 결투를 벌이는 동양 판타지 게임입니다.</p>
-      </article>
-      <article>
-        <h3>랜덤게임70</h3>
-        <p>화면을 쓸어 넘기면 새로운 미니게임을 만나는 세로형 픽셀 아케이드입니다.</p>
-      </article>
+        <article>
+          <img src="assets/guardians-cover.webp" alt="네 신수가 등장하는 사신수 표지">
+          <h3>사신수</h3>
+          <p>낯선 학교를 탐색하고 부적 카드로 실시간 결투를 벌이는 동양 판타지 게임입니다.</p>
+        </article>
+        <article>
+          <img src="assets/random-cover.webp" alt="노란 물음표와 픽셀 게임패드가 그려진 랜덤게임70 표지">
+          <h3>랜덤게임70</h3>
+          <p>화면을 쓸어 넘기면 새로운 미니게임을 만나는 세로형 픽셀 아케이드입니다.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="gallery" class="splide" aria-labelledby="gallery-title">
+      <div class="gallery-heading">
+        <h2 id="gallery-title">플레이 갤러리</h2>
+        <div class="splide__arrows">
+          <button type="button" class="splide__arrow splide__arrow--prev">이전</button>
+          <button type="button" class="splide__arrow splide__arrow--next">다음</button>
+        </div>
+      </div>
+      <div class="splide__track">
+        <ul class="splide__list">
+          <li class="splide__slide">
+            <img src="assets/classroom.webp" alt="책상 사이를 1인칭으로 탐색하는 교실 화면">
+            <p>사신수 · 교실에서 단서를 찾는 장면</p>
+          </li>
+          <li class="splide__slide">
+            <img src="assets/sky-pogo.webp" alt="점프 캐릭터가 공중 발판을 올라가는 세로 화면">
+            <p>랜덤게임70 · 스카이콩콩에서 발판을 타고 오르는 장면</p>
+          </li>
+          <li class="splide__slide">
+            <img src="assets/duel.webp" alt="위에서 내려다보는 부적 카드 결투 화면">
+            <p>사신수 · 경기장에서 부적 카드로 싸우는 장면</p>
+          </li>
+          <li class="splide__slide">
+            <img src="assets/street-dash.webp" alt="여러 자동차가 차선을 달리는 세로 화면">
+            <p>랜덤게임70 · 도로에서 차선을 바꾸는 장면</p>
+          </li>
+        </ul>
       </div>
     </section>
 
     <section id="merch">
       <h2>게임 굿즈</h2>
       <ul>
-        <li>라바 릿지 바람막이</li>
-        <li>라바 트레일 후드집업</li>
-        <li>사신수 데스크 매트</li>
-        <li>랜덤게임70 픽셀 핀</li>
-        <li>사신수 아트 프린트</li>
+        <li><img src="assets/windbreaker.webp" loading="lazy" alt="블랙과 라바 오렌지 절개 패널을 넣은 바람막이">라바 릿지 바람막이</li>
+        <li><img src="assets/ziphood.webp" loading="lazy" alt="앞 중심에 전체 지퍼를 달고 오렌지 옆면 패널을 넣은 블랙 후드집업">라바 트레일 후드집업</li>
+        <li><img src="assets/desk-mat.webp" loading="lazy" alt="네 신수의 수묵화가 인쇄된 데스크 매트">사신수 데스크 매트</li>
+        <li><img src="assets/arcade-pin.webp" loading="lazy" alt="픽셀 게임패드 모양 에나멜 핀">랜덤게임70 픽셀 핀</li>
+        <li><img src="assets/art-print.webp" loading="lazy" alt="네 신수의 원화를 담은 가로형 프린트">사신수 아트 프린트</li>
       </ul>
     </section>
 
