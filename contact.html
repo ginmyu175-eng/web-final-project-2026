@@ -7,13 +7,16 @@
   <title>문의하기 | 오렌지스톤 스튜디오</title>
   <link rel="stylesheet" href="style.css">
   <script src="theme.js" defer></script>
+  <script src="menu.js" defer></script>
   <script src="contact.js" defer></script>
 </head>
 <body>
   <header>
     <a href="index.html">오렌지스톤 스튜디오</a>
-    <nav aria-label="주 메뉴">
+    <button class="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false" hidden>메뉴 <span aria-hidden="true">☰</span></button>
+    <nav id="main-nav" aria-label="주 메뉴">
       <a href="index.html#games">게임</a>
+      <a href="index.html#gallery">갤러리</a>
       <a href="index.html#merch">굿즈</a>
       <a href="index.html#studio">스튜디오</a>
       <a href="contact.html" aria-current="page">문의하기</a>

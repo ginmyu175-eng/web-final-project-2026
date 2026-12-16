@@ -116,6 +116,7 @@ button {
 button:disabled { background: var(--disabled); color: var(--muted); }
 .theme-toggle { margin-top: 0; flex-shrink: 0; }
 .theme-toggle[aria-pressed="true"] { background: var(--surface); color: var(--ink); }
+.menu-toggle { display: none; margin-top: 0; }
 footer {
   padding-block: 1.25rem;
   border-top: 1px solid var(--line);
@@ -152,6 +153,12 @@ footer {
 
 @media (max-width: 600px) {
   header, main, footer { width: calc(100% - 2rem); }
-  header { flex-direction: column; align-items: flex-start; }
+  header { flex-wrap: wrap; gap: .5rem 1rem; }
+  header > a { flex-basis: 100%; }
+  header nav { order: 1; flex-basis: 100%; }
+  header nav a { padding-block: .4rem; }
+  .menu-toggle:not([hidden]) { display: inline-flex; gap: .5rem; align-items: center; }
+  .menu-toggle:not([hidden]) + nav { display: none; }
+  .menu-toggle[aria-expanded="true"] + nav { display: flex; }
   .game-grid, #merch ul { grid-template-columns: 1fr; }
 }
